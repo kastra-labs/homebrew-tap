@@ -1,7 +1,7 @@
 class Kastra < Formula
   desc "Kastra control-plane CLI — manage policies, evidence, agents, and CI from your terminal"
   homepage "https://github.com/kastra-labs/kastra-edge"
-  version "0.14.1" # filled by release.yml on a cli-v* tag
+  version "0.14.2" # filled by release.yml on a cli-v* tag
   license :cannot_represent
 
   # `kastra` is the universal, cross-platform control-plane CLI (distinct from
@@ -12,20 +12,20 @@ class Kastra < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v#{version}/kastra-darwin-arm64.tar.gz"
-      sha256 "38edf9c9c3ee4795d2630383e70b26a9e8e15a3ad57f8a31bdd334fb8292353f"
+      sha256 "26c498b11e23a833c09d9009aba7cc008a63cd20043281c4467415b5dbcf4d79"
     else
       url "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v#{version}/kastra-darwin-amd64.tar.gz"
-      sha256 "597b53a72e942920e135effa317ca0c991ad79f80b9bedc23a068b197fe1eb2d"
+      sha256 "b235de9e5b65e67b955fa042edf2bb4f00b2cac7604552cc54b02bdb3ef65a4a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v#{version}/kastra-linux-arm64.tar.gz"
-      sha256 "93ad8f1789bc09b28046bf80bbacb60d185d0edf16f1fbde6f2ffc26418aea8e"
+      sha256 "386a7fb0d9edfe95d472473830e16f398462c534a6df1ae6343b7ef90ebc2c82"
     else
       url "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v#{version}/kastra-linux-amd64.tar.gz"
-      sha256 "c821d0587fd57d1621ef09c1e4889fcdab63721c2fc5445e6626c64d2ca586e4"
+      sha256 "d3d468d4c673c0725906392abf1d133303fde9f7a37f3af1b8d1b85ce07a5afd"
     end
   end
 
