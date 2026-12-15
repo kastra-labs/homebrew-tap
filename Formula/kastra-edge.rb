@@ -1,7 +1,7 @@
 class KastraEdge < Formula
   desc "Kastra Edge clients (kastrahook, kastra-mcp, kastra-mcp-gateway, kastra-edge CLI)"
   homepage "https://github.com/kastra-labs/kastra-edge"
-  version "0.14.2" # filled by release.yml on a cli-v* tag
+  version "0.14.3" # filled by release.yml on a cli-v* tag
   license :cannot_represent
 
   # Published to the PUBLIC kastra-edge-releases repo (kastra-edge source is
@@ -9,10 +9,10 @@ class KastraEdge < Formula
   # version + sha256 are filled by .github/workflows/release.yml.
   if Hardware::CPU.arm?
     url "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v#{version}/kastra-edge-bundle-darwin-arm64.tar.gz"
-    sha256 "5a0bba76998eee8a762a9171027acfff224bfb498af2cee6efeebfb32d37d6a2"
+    sha256 "1bfedcb106774b60373997cfc8ac98fc05049d903bda85dc4090277c540b5b90"
   else
     url "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v#{version}/kastra-edge-bundle-darwin-amd64.tar.gz"
-    sha256 "ccebd05537620a1ceb800d46db807eafb27924ace38029de2c3b4257bdbedfda"
+    sha256 "fa1d0473cb29140074f6c58e0941b1844f7ce9a84826e3e65b6e50833c1246e1"
   end
 
   def install

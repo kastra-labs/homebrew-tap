@@ -1,15 +1,15 @@
 class Kastrahook < Formula
   desc "Kastra policy hook for Claude Code / Codex (PreToolUse enforcement)"
   homepage "https://github.com/kastra-labs/kastra-edge"
-  version "0.14.2" # filled by release.yml on a cli-v* tag
+  version "0.14.3" # filled by release.yml on a cli-v* tag
   license :cannot_represent
 
   if Hardware::CPU.arm?
     url "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v#{version}/kastrahook-darwin-arm64"
-    sha256 "8b4f2fd52416d745c0761aec84569762a9fc54ec45692887ba2f0c26e82bedba"
+    sha256 "997b1bee3edef1c463cda690d4f83afe3f5b5bd3e566b0f86587d846845cae51"
   else
     url "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v#{version}/kastrahook-darwin-amd64"
-    sha256 "8e83c3af5be91d57e5a11e6d0bfa90ea72e73effd9f23b16de5d05f013081fd9"
+    sha256 "4b17bf3ae13637ac19b0edfd1c347f314bfc92c77c7f123692476238f3d663a4"
   end
 
   def install
