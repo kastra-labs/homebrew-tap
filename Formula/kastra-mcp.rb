@@ -1,15 +1,15 @@
 class KastraMcp < Formula
   desc "Kastra read-only MCP server for Claude Code / Codex"
   homepage "https://github.com/kastra-labs/kastra-edge"
-  version "0.14.4" # filled by release.yml on a cli-v* tag
+  version "0.14.5" # filled by release.yml on a cli-v* tag
   license :cannot_represent
 
   if Hardware::CPU.arm?
     url "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v#{version}/kastra-mcp-darwin-arm64"
-    sha256 "93705d41f1617f7c54667c416374a08e8771192837ebd5644dfc6ef50477c46d"
+    sha256 "4685f33a88a52e53759a8043f962f24b201e19a47a43d5b53f18ebcd3b27b907"
   else
     url "https://github.com/kastra-labs/kastra-edge-releases/releases/download/cli-v#{version}/kastra-mcp-darwin-amd64"
-    sha256 "6f5a24efbc76039dc991291385b8ef387dd07eabccba19088fcc26d51ab044ea"
+    sha256 "fd91e1a13e1d59e97d2b128a0f310b07c3d816e58d5f52c9d76c10d898c05c38"
   end
 
   def install
